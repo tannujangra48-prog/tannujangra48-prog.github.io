@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101c34"/><stop offset="1" stop-color="#090f1d"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8aa3c2" stroke-opacity=".08"/></pattern></defs>
+<rect width="720" height="405" fill="url(#bg)"/><rect width="720" height="405" fill="url(#grid)"/>
+<circle cx="664" cy="26" r="115" fill="#34d399" opacity=".07"/>
+<text x="32" y="38" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">TANNU  /  PROJECT PREVIEW</text>
+<text x="32" y="78" fill="#f4f8ff" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" >GITHUB REPOSITORY EXPLORER</text>
+<rect x="30" y="106" width="660" height="265" rx="12" fill="#111e33" stroke="#2b3c58"/>
+<rect x="48" y="124" width="262" height="229" rx="9" fill="#172842" stroke="none"/>
+<rect x="326" y="124" width="346" height="229" rx="9" fill="#172842" stroke="none"/>
+<text x="66" y="151" fill="#c7d6e8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" >PUBLIC REPOSITORIES</text>
+<rect x="62" y="169" width="230" height="29" rx="5" fill="#1e334f" stroke="none"/>
+<text x="74" y="188" fill="#d7e5f4" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="500" >ATM_Simulation.py</text>
+<rect x="62" y="206" width="230" height="29" rx="5" fill="#1e334f" stroke="none"/>
+<text x="74" y="225" fill="#d7e5f4" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="500" >Excel_Data_Cleaning.xlsx</text>
+<rect x="62" y="243" width="230" height="29" rx="5" fill="#1e334f" stroke="none"/>
+<text x="74" y="262" fill="#d7e5f4" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="500" >Pandas_Sales_Analysis.py</text>
+<rect x="62" y="280" width="230" height="29" rx="5" fill="#1e334f" stroke="none"/>
+<text x="74" y="299" fill="#d7e5f4" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="500" >PowerBI_Dashboard.zip</text>
+<text x="348" y="151" fill="#c7d6e8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" >REPOSITORY ACTIVITY</text>
+<path d="M372 194L420 226L468 184L518 237L570 201L626 240" fill="none" stroke="#34d399" stroke-width="3"/>
+<circle cx="372" cy="194" r="6" fill="#34d399" stroke="#111e33" stroke-width="3"/>
+<circle cx="420" cy="226" r="6" fill="#34d399" stroke="#111e33" stroke-width="3"/>
+<circle cx="468" cy="184" r="6" fill="#34d399" stroke="#111e33" stroke-width="3"/>
+<circle cx="518" cy="237" r="6" fill="#34d399" stroke="#111e33" stroke-width="3"/>
+<circle cx="570" cy="201" r="6" fill="#34d399" stroke="#111e33" stroke-width="3"/>
+<circle cx="626" cy="240" r="6" fill="#34d399" stroke="#111e33" stroke-width="3"/>
+<text x="348" y="299" fill="#91a5bf" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="500" >main  ?  commits  ?  files</text>
+<text x="32" y="391" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">PYTHON / GITHUB API</text>
+</svg>

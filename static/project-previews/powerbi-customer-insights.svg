@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101c34"/><stop offset="1" stop-color="#090f1d"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8aa3c2" stroke-opacity=".08"/></pattern></defs>
+<rect width="720" height="405" fill="url(#bg)"/><rect width="720" height="405" fill="url(#grid)"/>
+<circle cx="664" cy="26" r="115" fill="#fb923c" opacity=".07"/>
+<text x="32" y="38" fill="#fb923c" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">TANNU  /  PROJECT PREVIEW</text>
+<text x="32" y="78" fill="#f4f8ff" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" >CUSTOMER INSIGHTS</text>
+<rect x="30" y="106" width="660" height="265" rx="12" fill="#111e33" stroke="#2b3c58"/>
+<rect x="48" y="122" width="130" height="59" rx="8" fill="#192b43" stroke="none"/>
+<text x="60" y="144" fill="#9aacc4" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" >SALES</text>
+<text x="60" y="166" fill="#fb923c" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" >Rs. 4.8L</text>
+<rect x="190" y="122" width="130" height="59" rx="8" fill="#192b43" stroke="none"/>
+<text x="202" y="144" fill="#9aacc4" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" >ORDERS</text>
+<text x="202" y="166" fill="#fb923c" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" >664</text>
+<rect x="332" y="122" width="130" height="59" rx="8" fill="#192b43" stroke="none"/>
+<text x="344" y="144" fill="#9aacc4" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" >GROWTH</text>
+<text x="344" y="166" fill="#fb923c" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" >+18%</text>
+<rect x="48" y="194" width="388" height="157" rx="8" fill="#172842" stroke="none"/>
+<text x="64" y="218" fill="#c7d6e8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" >PERFORMANCE BY MONTH</text>
+<rect x="69" y="289" width="25" height="42" rx="4" fill="#46759a" stroke="none"/>
+<rect x="117" y="263" width="25" height="68" rx="4" fill="#46759a" stroke="none"/>
+<rect x="165" y="276" width="25" height="55" rx="4" fill="#46759a" stroke="none"/>
+<rect x="213" y="237" width="25" height="94" rx="4" fill="#46759a" stroke="none"/>
+<rect x="261" y="254" width="25" height="77" rx="4" fill="#46759a" stroke="none"/>
+<rect x="309" y="215" width="25" height="116" rx="4" fill="#fb923c" stroke="none"/>
+<rect x="357" y="244" width="25" height="87" rx="4" fill="#46759a" stroke="none"/>
+<rect x="451" y="194" width="220" height="157" rx="8" fill="#172842" stroke="none"/>
+<text x="468" y="218" fill="#c7d6e8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" >CATEGORY MIX</text>
+<circle cx="561" cy="282" r="43" fill="none" stroke="#fb923c" stroke-width="18" stroke-dasharray="102 170" transform="rotate(-90 561 282)"/>
+<circle cx="561" cy="282" r="43" fill="none" stroke="#54769a" stroke-width="18" stroke-dasharray="65 207" stroke-dashoffset="-102" transform="rotate(-90 561 282)"/>
+<text x="32" y="391" fill="#fb923c" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">POWER BI / CUSTOMER ANALYTICS</text>
+</svg>
