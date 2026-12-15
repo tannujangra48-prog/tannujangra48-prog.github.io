@@ -824,6 +824,7 @@ body {
 header {
     background: rgba(9, 9, 9, 0.94);
     border-bottom: 1px solid var(--line);
+    justify-content: flex-end;
     padding: 18px 8%;
     backdrop-filter: blur(14px);
 }
@@ -1212,8 +1213,6 @@ nav a:focus-visible,
 <body>
 
 <header>
-    <h2>Tannu.</h2>
-
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
