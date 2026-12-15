@@ -3,7 +3,7 @@
 <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8aa3c2" stroke-opacity=".08"/></pattern></defs>
 <rect width="720" height="405" fill="url(#bg)"/><rect width="720" height="405" fill="url(#grid)"/>
 <circle cx="664" cy="26" r="115" fill="#34d399" opacity=".07"/>
-<text x="32" y="38" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">TANNU  /  PROJECT PREVIEW</text>
+<text x="32" y="38" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">TANNU  /  ILLUSTRATIVE PREVIEW</text>
 <text x="32" y="78" fill="#f4f8ff" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" >GITHUB REPOSITORY EXPLORER</text>
 <rect x="30" y="106" width="660" height="265" rx="12" fill="#111e33" stroke="#2b3c58"/>
 <rect x="48" y="124" width="262" height="229" rx="9" fill="#172842" stroke="none"/>

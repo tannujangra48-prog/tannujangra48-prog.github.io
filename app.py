@@ -50,7 +50,7 @@ html = """
         }
 
         body {
-            font-family: Arial, sans-serif;
+            font-family: Inter, "Segoe UI", Arial, sans-serif;
             background: #0b1120;
             color: white;
             line-height: 1.6;
@@ -393,51 +393,82 @@ html = """
 }
 
 .project-card {
+    background: linear-gradient(155deg, #17263e 0%, #111c30 100%);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
     display: flex;
     flex-direction: column;
-    min-height: 260px;
+    min-height: 100%;
+    overflow: hidden;
+    padding: 18px;
+    transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.projects-container {
+    align-items: stretch;
+    gap: 24px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+
+.project-card:hover {
+    border-color: rgba(0, 230, 195, 0.72);
+    box-shadow: 0 20px 42px rgba(0, 0, 0, 0.28), 0 0 22px rgba(0, 230, 195, 0.08);
+    transform: translateY(-6px);
 }
 
 .project-preview {
     aspect-ratio: 16 / 9;
     background: #101c34;
-    border: 1px solid #263852;
-    border-radius: 9px;
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 12px;
     display: block;
-    margin-bottom: 18px;
+    margin-bottom: 16px;
     object-fit: cover;
-    transition: transform 0.35s ease;
+    transition: transform 0.35s ease, border-color 0.35s ease;
     width: 100%;
 }
 
 .project-card:hover .project-preview {
-    transform: scale(1.015);
+    border-color: rgba(0, 230, 195, 0.48);
+    transform: scale(1.01);
 }
 
 .project-label {
+    align-self: flex-start;
+    background: rgba(0, 230, 195, 0.08);
+    border: 1px solid rgba(0, 230, 195, 0.2);
+    border-radius: 999px;
     color: #00e6c3;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: bold;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
+    padding: 5px 9px;
     text-transform: uppercase;
-    letter-spacing: 1px;
+    letter-spacing: 0.08em;
 }
 
 .project-card h3 {
-    font-size: 20px;
+    color: #f3f7fc;
+    font-size: 19px;
+    line-height: 1.35;
+    margin-bottom: 8px;
 }
 
 .project-card p {
-    line-height: 1.8;
-    margin-bottom: 20px;
+    color: #c5d0df;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 16px;
 }
 
 .project-tech {
     color: #00e6c3;
-    font-size: 13px;
+    border-top: 1px solid rgba(148, 163, 184, 0.15);
+    font-size: 12px;
     font-weight: bold;
     margin-top: auto;
-    padding-top: 15px;
+    padding-top: 13px;
 }
 
 .project-card .project-github-link {
@@ -455,6 +486,11 @@ html = """
     padding: 7px 11px;
     text-decoration: none;
     transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.project-card .project-github-link:focus-visible {
+    outline: 2px solid #00e6c3;
+    outline-offset: 3px;
 }
 
 .project-card .project-github-link:hover {
@@ -492,6 +528,33 @@ html = """
     .project-search-input {
         flex-basis: auto;
         width: 100%;
+    }
+
+    .projects-container {
+        gap: 18px;
+        grid-template-columns: 1fr;
+    }
+
+    .project-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-card {
+        padding: 16px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    .project-card,
+    .project-preview,
+    .project-card .project-github-link {
+        transition: none;
+    }
+
+    .project-card:hover,
+    .project-card:hover .project-preview,
+    .project-card .project-github-link:hover {
+        transform: none;
     }
 }
 
@@ -837,7 +900,7 @@ html = """
 
         <div class="stat-card">
             <h2>13</h2>
-            <p>Downloadable Projects</p>
+            <p>Portfolio Projects</p>
         </div>
 
         <div class="stat-card">
@@ -956,7 +1019,7 @@ html = """
     <h2 class="heading">My Projects</h2>
 
     <p class="projects-intro">
-        Explore my downloadable projects in Excel, Python, data analytics,
+        Explore my projects in Excel, Python, data analytics,
         Power BI and GitHub.
     </p>
 
@@ -994,7 +1057,7 @@ html = """
 
     <div class="projects-container" id="project-list">
         <div class="card project-card" data-project-category="excel">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/excel-data-cleaning.svg') }}" alt="Excel data cleaning workbook preview with sample rows, a highlighted issue and a summary chart" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/excel-data-cleaning.svg') }}" alt="Illustrative Excel data cleaning preview with sample rows, a highlighted issue and a summary chart" loading="lazy" decoding="async">
             <span class="project-label">Excel | Data Cleaning</span>
             <h3>Excel Data Cleaning Workbook</h3>
             <p>Clean a sample orders dataset by removing duplicate records, filling missing values and standardizing regions.</p>
@@ -1003,7 +1066,7 @@ html = """
         </div>
 
         <div class="card project-card" data-project-category="excel">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/excel-sales-dashboard.svg') }}" alt="Excel sales dashboard preview with spreadsheet data and regional sales bars" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/excel-sales-dashboard.svg') }}" alt="Illustrative Excel sales dashboard preview with spreadsheet-style data and regional sales bars" loading="lazy" decoding="async">
             <span class="project-label">Excel | Dashboard</span>
             <h3>Excel Sales Dashboard</h3>
             <p>Explore sales performance with the existing workbook's dashboard and sales data sheets.</p>
@@ -1012,7 +1075,7 @@ html = """
         </div>
 
         <div class="card project-card" data-project-category="excel">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/product-sales-analysis.svg') }}" alt="Product and regional sales analysis preview with product rows and a bar chart" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/product-sales-analysis.svg') }}" alt="Illustrative product and regional sales analysis preview with product rows and a bar chart" loading="lazy" decoding="async">
             <span class="project-label">Excel | Analysis</span>
             <h3>Product Sales &amp; Regional Analysis</h3>
             <p>Analyze product performance and compare sales across regions using a 1,500-row sample workbook.</p>
@@ -1021,7 +1084,7 @@ html = """
         </div>
 
         <div class="card project-card" data-project-category="python">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/atm-simulation.svg') }}" alt="Python ATM simulation preview showing account logic and a balance status panel" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/atm-simulation.svg') }}" alt="Illustrative Python ATM simulation preview with account code and a balance status panel" loading="lazy" decoding="async">
             <span class="project-label">Python | ATM</span>
             <h3>ATM Simulation</h3>
             <p>Practice PIN checks, balance inquiries, deposits, withdrawals and a mini statement with a demo account.</p>
@@ -1031,7 +1094,7 @@ html = """
         </div>
 
         <div class="card project-card" data-project-category="python">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/login-system.svg') }}" alt="Python login system preview with authentication code and a hashed-password status" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/login-system.svg') }}" alt="Illustrative Python login system preview with authentication code and a hashed-password status" loading="lazy" decoding="async">
             <span class="project-label">Python | Login</span>
             <h3>Local Login System</h3>
             <p>A learning example that verifies a demo password using a salted PBKDF2 hash. Not for production authentication.</p>
@@ -1040,7 +1103,7 @@ html = """
         </div>
 
         <div class="card project-card" data-project-category="python">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/python-calculator.svg') }}" alt="Command-line calculator preview showing Python calculation logic and a sample result" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/python-calculator.svg') }}" alt="Illustrative command-line calculator preview with Python calculation logic and a sample result" loading="lazy" decoding="async">
             <span class="project-label">Python | Calculator</span>
             <h3>Command-Line Calculator</h3>
             <p>Perform addition, subtraction, multiplication and division with input checks and division-by-zero handling.</p>
@@ -1049,7 +1112,7 @@ html = """
         </div>
 
         <div class="card project-card" data-project-category="python">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/banking-application.svg') }}" alt="Python banking application preview with account actions and a balance summary" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/banking-application.svg') }}" alt="Illustrative Python banking application preview with account actions and a balance summary" loading="lazy" decoding="async">
             <span class="project-label">Python | Banking</span>
             <h3>Banking Application</h3>
             <p>Manage a practice account with deposits, withdrawals, balance checks and an in-memory transaction history.</p>
@@ -1058,7 +1121,7 @@ html = """
         </div>
 
         <div class="card project-card" data-project-category="analytics">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/pandas-sales-analysis.svg') }}" alt="Pandas sales analysis preview with a grouped revenue table and chart" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/pandas-sales-analysis.svg') }}" alt="Illustrative Pandas sales analysis preview with a grouped revenue table and chart" loading="lazy" decoding="async">
             <span class="project-label">Pandas | Analysis</span>
             <h3>Pandas Sales Analysis</h3>
             <p>Clean sample sales records, calculate revenue and summarize results by region and product.</p>
@@ -1067,7 +1130,7 @@ html = """
         </div>
 
         <div class="card project-card" data-project-category="analytics">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/numpy-statistics.svg') }}" alt="NumPy statistics preview showing a numeric array and descriptive metrics" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/numpy-statistics.svg') }}" alt="Illustrative NumPy statistics preview with a numeric array and descriptive metrics" loading="lazy" decoding="async">
             <span class="project-label">NumPy | Statistics</span>
             <h3>NumPy Sales Statistics</h3>
             <p>Calculate totals, averages, medians, minimums, maximums and standard deviation from sample sales.</p>
@@ -1076,7 +1139,7 @@ html = """
         </div>
 
         <div class="card project-card" data-project-category="powerbi">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/powerbi-sales-dashboard.svg') }}" alt="Power BI sales dashboard preview with KPI cards and monthly category charts" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/powerbi-sales-dashboard.svg') }}" alt="Illustrative Power BI sales dashboard preview with KPI cards and category charts" loading="lazy" decoding="async">
             <span class="project-label">Power BI | Starter Kit</span>
             <h3>Sales Performance Dashboard</h3>
             <p>Import sample sales data and DAX measures into Power BI Desktop to build a sales dashboard.</p>
@@ -1085,7 +1148,7 @@ html = """
         </div>
 
         <div class="card project-card" data-project-category="powerbi">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/powerbi-customer-insights.svg') }}" alt="Power BI customer insights preview with revenue, customer, and satisfaction metrics" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/powerbi-customer-insights.svg') }}" alt="Illustrative Power BI customer insights preview with example revenue and satisfaction metrics" loading="lazy" decoding="async">
             <span class="project-label">Power BI | Starter Kit</span>
             <h3>Customer Insights Dashboard</h3>
             <p>Explore sample customer revenue, segments and satisfaction with a Power BI data and DAX starter pack.</p>
@@ -1094,7 +1157,7 @@ html = """
         </div>
 
         <div class="card project-card" data-project-category="github">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/github-repository-explorer.svg') }}" alt="GitHub repository explorer preview showing repository files and commit activity" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/github-repository-explorer.svg') }}" alt="Illustrative GitHub repository explorer preview with repository files and activity nodes" loading="lazy" decoding="async">
             <span class="project-label">GitHub | API</span>
             <h3>GitHub Repository Explorer</h3>
             <p>Fetch and list public repositories for a chosen GitHub username using the unauthenticated public API.</p>
@@ -1103,7 +1166,7 @@ html = """
         </div>
 
         <div class="card project-card" data-project-category="python">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/student-management.svg') }}" alt="Student management preview with Python record logic and a sample records table" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/student-management.svg') }}" alt="Illustrative student management preview with Python record logic and a sample table" loading="lazy" decoding="async">
             <span class="project-label">Python | Student Records</span>
             <h3>Student Management System</h3>
             <p>Add, find, update and remove student records with score validation in a simple command-line program.</p>
