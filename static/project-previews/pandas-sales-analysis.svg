@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101c34"/><stop offset="1" stop-color="#090f1d"/></linearGradient>
 <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8aa3c2" stroke-opacity=".08"/></pattern></defs>
@@ -29,4 +30,37 @@
 <text x="518" y="299" fill="#8fa4bf" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" >MEDIAN</text>
 <text x="518" y="318" fill="#c084fc" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" >1,240</text>
 <text x="32" y="391" fill="#c084fc" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">PYTHON / DATAFRAMES</text>
+=======
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101c34"/><stop offset="1" stop-color="#090f1d"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8aa3c2" stroke-opacity=".08"/></pattern></defs>
+<rect width="720" height="405" fill="url(#bg)"/><rect width="720" height="405" fill="url(#grid)"/>
+<circle cx="664" cy="26" r="115" fill="#c084fc" opacity=".07"/>
+<text x="32" y="38" fill="#c084fc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">TANNU  /  ILLUSTRATIVE PREVIEW</text>
+<text x="32" y="78" fill="#f4f8ff" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" >PANDAS SALES ANALYSIS</text>
+<rect x="30" y="106" width="438" height="265" rx="12" fill="#111e33" stroke="#2b3c58"/>
+<rect x="482" y="106" width="208" height="265" rx="12" fill="#111e33" stroke="#2b3c58"/>
+<text x="50" y="134" fill="#c7d6e8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" >GROUP BY REGION</text>
+<path d="M50 174H449" stroke="#637792" stroke-opacity=".18"/>
+<path d="M50 218H449" stroke="#637792" stroke-opacity=".18"/>
+<path d="M50 262H449" stroke="#637792" stroke-opacity=".18"/>
+<path d="M50 306H449" stroke="#637792" stroke-opacity=".18"/>
+<rect x="66" y="263" width="31" height="74" rx="5" fill="#6654a6" stroke="none"/>
+<rect x="125" y="215" width="31" height="122" rx="5" fill="#6654a6" stroke="none"/>
+<rect x="184" y="246" width="31" height="91" rx="5" fill="#6654a6" stroke="none"/>
+<rect x="243" y="181" width="31" height="156" rx="5" fill="#6654a6" stroke="none"/>
+<rect x="302" y="225" width="31" height="112" rx="5" fill="#c084fc" stroke="none"/>
+<rect x="361" y="156" width="31" height="181" rx="5" fill="#6654a6" stroke="none"/>
+<text x="510" y="139" fill="#aabbd1" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" >DATA SNAPSHOT</text>
+<rect x="505" y="164" width="160" height="47" rx="8" fill="#172842" stroke="none"/>
+<text x="518" y="183" fill="#8fa4bf" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" >TOTAL</text>
+<text x="518" y="202" fill="#c084fc" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" >1,329</text>
+<rect x="505" y="222" width="160" height="47" rx="8" fill="#172842" stroke="none"/>
+<text x="518" y="241" fill="#8fa4bf" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" >AVERAGE</text>
+<text x="518" y="260" fill="#c084fc" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" >1,148</text>
+<rect x="505" y="280" width="160" height="47" rx="8" fill="#172842" stroke="none"/>
+<text x="518" y="299" fill="#8fa4bf" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" >MEDIAN</text>
+<text x="518" y="318" fill="#c084fc" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" >1,240</text>
+<text x="32" y="391" fill="#c084fc" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">PYTHON / DATAFRAMES</text>
+>>>>>>> origin/main
 </svg>
