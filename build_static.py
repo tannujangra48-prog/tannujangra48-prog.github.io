@@ -1,5 +1,5 @@
 from pathlib import Path
-from shutil import copytree
+from shutil import copy2, copytree
 
 from app import app
 
@@ -23,6 +23,10 @@ def main() -> None:
         ROOT / "static" / "project-previews",
         OUTPUT / "static" / "project-previews",
         dirs_exist_ok=True,
+    )
+    copy2(
+        ROOT / "static" / "Tannu_Data_Analyst_Resume_Gurugram.pdf",
+        OUTPUT / "static" / "Tannu_Data_Analyst_Resume_Gurugram.pdf",
     )
     print(f"Static portfolio built at {OUTPUT}")
 

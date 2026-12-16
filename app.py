@@ -42,6 +42,55 @@ html = """
     margin-top: 0;
 }
 
+.resume-highlight {
+    align-items: center;
+    background: linear-gradient(135deg, rgba(0, 230, 195, 0.16), rgba(197, 160, 255, 0.12));
+    border: 1px solid #00e6c3;
+    border-radius: 14px;
+    box-shadow: 0 10px 32px rgba(0, 230, 195, 0.12);
+    display: flex;
+    gap: 18px;
+    justify-content: space-between;
+    margin: 0 auto 28px;
+    max-width: 1100px;
+    padding: 16px 18px;
+}
+
+.resume-highlight-copy strong {
+    color: #ffffff;
+    display: block;
+    font-size: 17px;
+}
+
+.resume-highlight-copy span {
+    color: #c5d0df;
+    display: block;
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+.resume-highlight-actions {
+    display: flex;
+    flex-shrink: 0;
+    gap: 10px;
+}
+
+.resume-highlight-actions .home-cta {
+    margin: 0;
+    padding: 10px 16px;
+}
+
+@media(max-width: 700px) {
+    .resume-highlight {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .resume-highlight-actions {
+        flex-wrap: wrap;
+    }
+}
+
         * {
             margin: 0;
             padding: 0;
@@ -1227,6 +1276,26 @@ nav a:focus-visible,
 
 <section class="home" id="home">
 
+    <div class="resume-highlight">
+        <div class="resume-highlight-copy">
+            <strong>My Data Analyst Resume</strong>
+            <span>One-page resume with skills and portfolio projects</span>
+        </div>
+        <div class="resume-highlight-actions">
+            <a href="{{ url_for('static', filename='Tannu_Data_Analyst_Resume_Gurugram.pdf') }}"
+               class="home-cta primary"
+               target="_blank"
+               rel="noopener noreferrer">
+                Open Resume
+            </a>
+            <a href="{{ url_for('static', filename='Tannu_Data_Analyst_Resume_Gurugram.pdf') }}"
+               class="home-cta"
+               download>
+                Download Resume
+            </a>
+        </div>
+    </div>
+
     <div class="home-layout">
 
         <!-- LEFT SIDE: INTRODUCTION -->
@@ -1603,6 +1672,7 @@ nav a:focus-visible,
         <h3>Data Analytics Training</h3>
 
         <p>Zillionstech IT Institute, Rewari</p>
+        <p><a href="https://www.zillionsoftech.com/" target="_blank" rel="noopener noreferrer">https://www.zillionsoftech.com/</a></p>
 
         <p>2026 – Present (Ongoing)</p>
 
