@@ -1555,7 +1555,7 @@ nav a:focus-visible,
         </div>
 
         <div class="card project-card" data-project-category="python">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/atm-simulation.png') }}" alt="ATM simulation demo output showing balance, deposit, withdrawal and mini statement" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/atm-simulation.png') }}" alt="Illustrative ATM interface concept based on the Python simulation; the project itself runs in the console" loading="lazy" decoding="async">
             <span class="project-label">Python | ATM</span>
             <h3>ATM Simulation</h3>
             <p>Practice PIN checks, balance inquiries, deposits, withdrawals and a mini statement with a demo account.</p>
@@ -1565,7 +1565,7 @@ nav a:focus-visible,
         </div>
 
         <div class="card project-card" data-project-category="python">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/login-system.png') }}" alt="Login system demo output confirming a successful demo login and showing the learning-only notice" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/login-system.png') }}" alt="Illustrative login-page concept for the Python login demo, showing a masked password and success state" loading="lazy" decoding="async">
             <span class="project-label">Python | Login</span>
             <h3>Local Login System</h3>
             <p>A learning example that verifies a demo password using a salted PBKDF2 hash. Not for production authentication.</p>
@@ -1574,7 +1574,7 @@ nav a:focus-visible,
         </div>
 
         <div class="card project-card" data-project-category="python">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/python-calculator.png') }}" alt="Calculator program output showing a sample multiplication and result" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/python-calculator.png') }}" alt="Illustrative calculator interface concept for the Python command-line calculator, showing 12 times 8 equals 96" loading="lazy" decoding="async">
             <span class="project-label">Python | Calculator</span>
             <h3>Command-Line Calculator</h3>
             <p>Perform addition, subtraction, multiplication and division with input checks and division-by-zero handling.</p>
@@ -1583,7 +1583,7 @@ nav a:focus-visible,
         </div>
 
         <div class="card project-card" data-project-category="python">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/banking-application.png') }}" alt="Banking application demo output showing balance, transactions and updated history" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/banking-application.png') }}" alt="Illustrative banking dashboard concept for the console demo, showing a sample balance and transactions" loading="lazy" decoding="async">
             <span class="project-label">Python | Banking</span>
             <h3>Banking Application</h3>
             <p>Manage a practice account with deposits, withdrawals, balance checks and an in-memory transaction history.</p>
@@ -1592,7 +1592,7 @@ nav a:focus-visible,
         </div>
 
         <div class="card project-card" data-project-category="analytics">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/pandas-sales-analysis.png') }}" alt="Pandas sales analysis output with revenue totals by region and product, calculated from the script's sample data" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/pandas-sales-analysis.png') }}" alt="Illustrative analytics dashboard using sales totals calculated from the script's sample data" loading="lazy" decoding="async">
             <span class="project-label">Pandas | Analysis</span>
             <h3>Pandas Sales Analysis</h3>
             <p>Clean sample sales records, calculate revenue and summarize results by region and product.</p>
@@ -1601,7 +1601,7 @@ nav a:focus-visible,
         </div>
 
         <div class="card project-card" data-project-category="analytics">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/numpy-statistics.png') }}" alt="NumPy script output showing descriptive statistics for its seven sample sales values" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/numpy-statistics.png') }}" alt="Illustrative statistics dashboard using descriptive metrics from the NumPy script's seven sample sales values" loading="lazy" decoding="async">
             <span class="project-label">NumPy | Statistics</span>
             <h3>NumPy Sales Statistics</h3>
             <p>Calculate totals, averages, medians, minimums, maximums and standard deviation from sample sales.</p>
@@ -1610,7 +1610,7 @@ nav a:focus-visible,
         </div>
 
         <div class="card project-card" data-project-category="powerbi">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/powerbi-sales-dashboard.png') }}" alt="Sales dashboard visualization calculated from the starter kit's sales CSV; the starter kit does not include a PBIX dashboard" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/powerbi-sales-dashboard.png') }}" alt="Illustrative Power BI dashboard layout using the starter kit's sales CSV; no PBIX dashboard is included" loading="lazy" decoding="async">
             <span class="project-label">Power BI | Starter Kit</span>
             <h3>Sales Performance Dashboard</h3>
             <p>Import sample sales data and DAX measures into Power BI Desktop to build a sales dashboard.</p>
@@ -1619,7 +1619,7 @@ nav a:focus-visible,
         </div>
 
         <div class="card project-card" data-project-category="powerbi">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/powerbi-customer-insights.png') }}" alt="Customer insights visualization calculated from the starter kit's customer CSV; the starter kit does not include a PBIX dashboard" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/powerbi-customer-insights.png') }}" alt="Illustrative Power BI customer dashboard layout using the starter kit's CSV; no PBIX dashboard is included" loading="lazy" decoding="async">
             <span class="project-label">Power BI | Starter Kit</span>
             <h3>Customer Insights Dashboard</h3>
             <p>Explore sample customer revenue, segments and satisfaction with a Power BI data and DAX starter pack.</p>
@@ -1628,7 +1628,7 @@ nav a:focus-visible,
         </div>
 
         <div class="card project-card" data-project-category="github">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/github-repository-explorer.png') }}" alt="Repository explorer program output listing public repositories returned by the GitHub API" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/github-repository-explorer.png') }}" alt="Illustrative repository explorer interface populated with public repositories returned by the project's API" loading="lazy" decoding="async">
             <span class="project-label">GitHub | API</span>
             <h3>GitHub Repository Explorer</h3>
             <p>Fetch and list public repositories for a chosen GitHub username using the unauthenticated public API.</p>
@@ -1637,7 +1637,7 @@ nav a:focus-visible,
         </div>
 
         <div class="card project-card" data-project-category="python">
-            <img class="project-preview" src="{{ url_for('static', filename='project-previews/student-management.png') }}" alt="Student management program output showing a demo record being saved, listed and found" loading="lazy" decoding="async">
+            <img class="project-preview" src="{{ url_for('static', filename='project-previews/student-management.png') }}" alt="Illustrative student-management dashboard concept; the Python project stores records in memory" loading="lazy" decoding="async">
             <span class="project-label">Python | Student Records</span>
             <h3>Student Management System</h3>
             <p>Add, find, update and remove student records with score validation in a simple command-line program.</p>
