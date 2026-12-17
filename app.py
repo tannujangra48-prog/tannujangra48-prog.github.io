@@ -1066,6 +1066,54 @@ section {
     border-radius: 14px;
 }
 
+.skills-container {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.skills-container .skill-card {
+    min-height: 235px;
+    overflow: hidden;
+    padding: 22px;
+    position: relative;
+}
+
+.skill-card-step {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    position: absolute;
+    right: 18px;
+    top: 16px;
+}
+
+.skill-logo {
+    align-items: center;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    display: flex;
+    height: 66px;
+    justify-content: center;
+    margin-bottom: 18px;
+    width: 66px;
+}
+
+.skill-logo svg {
+    height: 42px;
+    width: 42px;
+}
+
+.skills-container .skill-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.skills-container .skill-card p {
+    font-size: 13px;
+    line-height: 1.65;
+}
+
 .skills-container .card:hover,
 .card:hover {
     border-color: rgba(255, 154, 36, 0.68);
@@ -1254,6 +1302,16 @@ nav a:focus-visible,
     .project-dashboard {
         padding: 18px;
     }
+
+    .skills-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media(max-width: 420px) {
+    .skills-container {
+        grid-template-columns: minmax(0, 1fr);
+    }
 }
 
     </style>
@@ -1430,46 +1488,92 @@ nav a:focus-visible,
 
     <div class="skills-container">
 
-        <div class="card">
-            <h3>Microsoft Excel</h3>
-            <p>
-                Data Cleaning, Formatting, Sorting,
-                Filtering, Formulas, PivotTables and Charts.
-            </p>
-        </div>
-
-        <div class="card">
+        <div class="card skill-card">
+            <span class="skill-card-step">01</span>
+            <div class="skill-logo" aria-hidden="true">
+                <svg viewBox="0 0 48 48" focusable="false">
+                    <path fill="#3776AB" d="M24 3h10c5 0 8 3 8 8v7H24c-4 0-7 3-7 7v5h-6c-5 0-8-3-8-8v-8c0-5 3-8 8-8h4V9c0-4 3-6 9-6Z"/>
+                    <circle cx="29" cy="10" r="2" fill="#fff"/>
+                    <path fill="#FFD43B" d="M24 45H14c-5 0-8-3-8-8v-7h18c4 0 7-3 7-7v-5h6c5 0 8 3 8 8v8c0 5-3 8-8 8h-4v2c0 4-3 6-9 6Z" transform="translate(0 -3)"/>
+                    <circle cx="19" cy="38" r="2" fill="#fff"/>
+                </svg>
+            </div>
             <h3>Python</h3>
             <p>
-                Functions, Loops, Conditional Statements,
-                File Handling and Tkinter.
+                Functions, loops, conditions, file handling and Tkinter.
             </p>
         </div>
 
-        <div class="card">
-            <h3>SQL & MySQL</h3>
+        <div class="card skill-card">
+            <span class="skill-card-step">02</span>
+            <div class="skill-logo" aria-hidden="true">
+                <svg viewBox="0 0 48 48" focusable="false">
+                    <path fill="#21A366" d="M26 5h17a2 2 0 0 1 2 2v34a2 2 0 0 1-2 2H26z"/>
+                    <path fill="#107C41" d="M5 10 26 6v36L5 38z"/>
+                    <path fill="#185C37" d="M5 10 26 6v7L5 17z"/>
+                    <path fill="#fff" d="m10 17 4.2-.3 3.2 5.2 3.4-6.1 4.2-.3-5.3 8.8 5.2 9-4.4-.3-3.1-5.4-3.3 5-4.4-.3 5.6-8.1z"/>
+                    <path fill="#33C481" d="M29 12h11v4H29zm0 9h11v4H29zm0 9h11v4H29z"/>
+                </svg>
+            </div>
+            <h3>Microsoft Excel</h3>
             <p>
-                CRUD Operations, Joins, Primary Keys,
-                Foreign Keys and Relationships.
+                Data cleaning, formulas, PivotTables, charts and reporting.
             </p>
         </div>
 
-        <div class="card">
-            <h3>Libraries</h3>
-            <p>
-                Pandas and NumPy.
-            </p>
-        </div>
-
-        <div class="card">
+        <div class="card skill-card">
+            <span class="skill-card-step">03</span>
+            <div class="skill-logo" aria-hidden="true">
+                <svg viewBox="0 0 48 48" focusable="false">
+                    <path fill="#F2C811" d="M9 29h7v13H9zm12-10h7v23h-7zm12-9h7v32h-7z"/>
+                    <path fill="#F2C811" d="M8 24c8-8 17-11 30-11v4c-11 0-20 3-28 10z"/>
+                </svg>
+            </div>
             <h3>Power BI</h3>
             <p>
-                Basic familiarity with Business Intelligence
-                and data visualization.
+                Business intelligence, data visualization and dashboard fundamentals.
             </p>
         </div>
 
-        <div class="card">
+        <div class="card skill-card">
+            <span class="skill-card-step">04</span>
+            <div class="skill-logo" aria-hidden="true">
+                <svg viewBox="0 0 48 48" focusable="false">
+                    <ellipse cx="24" cy="10" rx="16" ry="6" fill="#4479A1"/>
+                    <path fill="#4479A1" d="M8 10v9c0 3 7 6 16 6s16-3 16-6v-9c0 3-7 6-16 6S8 13 8 10Zm0 13v9c0 3 7 6 16 6s16-3 16-6v-9c0 3-7 6-16 6S8 26 8 23Z"/>
+                    <path fill="#6EA5C8" d="M8 18c0 3 7 6 16 6s16-3 16-6v6c0 3-7 6-16 6S8 27 8 24z"/>
+                </svg>
+            </div>
+            <h3>SQL &amp; MySQL</h3>
+            <p>
+                CRUD operations, joins, keys and relational data.
+            </p>
+        </div>
+
+        <div class="card skill-card">
+            <span class="skill-card-step">05</span>
+            <div class="skill-logo" aria-hidden="true">
+                <svg viewBox="0 0 48 48" focusable="false">
+                    <rect x="2" y="7" width="20" height="34" rx="5" fill="#150458"/>
+                    <text x="12" y="29" fill="#FFD43B" font-size="12" font-weight="700" text-anchor="middle">pd</text>
+                    <rect x="26" y="7" width="20" height="34" rx="5" fill="#4DABCF"/>
+                    <text x="36" y="29" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">np</text>
+                </svg>
+            </div>
+            <h3>Libraries</h3>
+            <p>
+                Pandas for data wrangling and NumPy for numerical analysis.
+            </p>
+        </div>
+
+        <div class="card skill-card">
+            <span class="skill-card-step">06</span>
+            <div class="skill-logo" aria-hidden="true">
+                <svg viewBox="0 0 48 48" focusable="false">
+                    <rect x="4" y="6" width="40" height="36" rx="7" fill="#263852"/>
+                    <path d="m18 17-7 7 7 7m12-14 7 7-7 7m-4-18-5 22" fill="none" stroke="#FF9A24" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+                </svg>
+            </div>
             <h3>Tools</h3>
             <p>
                 Jupyter Notebook, VS Code,
